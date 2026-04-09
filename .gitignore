@@ -1,0 +1,70 @@
+# Build directories
+build/
+debug/
+release/
+*.pro.user
+*.pro.user.*
+
+# Compiled Object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Qt generated files
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.qm
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# Large binary dependencies
+ffmpeg/*.zip
+ffmpeg/*.7z
+ffmpeg/*.tar.gz
+openssl/*.zip
+openssl/*.7z
+openssl/*.tar.gz
+
+# Test video files
+test_video/*.zip
+test_video/*.mp4
+test_video/*.avi
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib
+~$*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
